@@ -1,0 +1,26 @@
+Welcome to the RebeliaProgramowalnychZaskroncow wiki!
+
+Here are our project targets:
+
+Game:
+1. Real time multiplayer game, with up to 10 players to connect and play together.
+2. Each player controls a snake in a battle to survive as a last one standing.
+3. Snakes are "drawing points" and their heads will colide with its or other snakes' trails or other obstacles.
+4. Starting map conditons will be customizable with lua script which is delivered by host of the game. It will contain information such as win conditions or game physics.
+5. Snakes will also have some weapons which they can use to their advantage to win the game.
+(6.) Players may also program their own weapons in lua files in order to create their own, unique weapon.
+(7.) There will be also simple AI players to play with.
+(8.) Game will have sound effects.
+
+Assumptions:
+1. We will create graphical UI in QT. Game should work both on unix or windows platform.
+2. We will use X library to realise network connections.
+(3.) We will take Test Driven Development, so there will be test service for every feature to make sure everything works as desired.
+
+Network connection:
+1. Players will connect to a server to meet and host games. Player may create a room for others to enter.
+2. When the game starts, everyone download map settings from host and share their weapon scripts.
+3. When the game begins, host of the game runs server instance which will serve as a synchronisation source for all of the players.
+4. Game waits for all players being synced before allowing to make the next move.
+(4.) Game doesn't wait for other players, it tries to extrapolate the movement and is able to correct the situation when late packet arrives.
+
