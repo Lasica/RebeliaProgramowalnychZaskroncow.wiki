@@ -35,3 +35,6 @@ http://www.boost.org/doc/libs/1_37_0/libs/serialization/doc/archives.html#archiv
 
 CMAKE_BOOST_TESTS:
 http://neyasystems.com/an-engineers-guide-to-unit-testing-cmake-and-boost-unit-tests/
+
+CMAKE_OWN_LIBRARY:
+http://stackoverflow.com/questions/14306642/adding-multiple-executables-in-cmake
