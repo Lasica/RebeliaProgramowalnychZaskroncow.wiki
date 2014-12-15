@@ -24,3 +24,14 @@ Network connection:
 4. Game waits for all players being synced before allowing to make the next move.
 (4.) Game doesn't wait for other players, it tries to extrapolate the movement and is able to correct the situation when late packet arrives.
 
+
+Useful links:
+
+BOOST_TESTS:
+http://www.boost.org/doc/libs/1_57_0/libs/test/doc/html/utf/testing-tools/reference.html
+
+SERIALIZATION:
+http://www.boost.org/doc/libs/1_37_0/libs/serialization/doc/archives.html#archive_models
+
+CMAKE_BOOST_TESTS:
+http://neyasystems.com/an-engineers-guide-to-unit-testing-cmake-and-boost-unit-tests/
