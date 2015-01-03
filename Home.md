@@ -38,3 +38,6 @@ http://neyasystems.com/an-engineers-guide-to-unit-testing-cmake-and-boost-unit-t
 
 CMAKE_OWN_LIBRARY:
 http://stackoverflow.com/questions/14306642/adding-multiple-executables-in-cmake
+
+
+# Uwaga do BOOST::TEST, jeżeli wam jakiś test nie działa (oblewa, a wydaje sie wam, że nie powinien), lub po prostu chcecie więcej info na temat danego testu, to odpalcie go ręcznie z dopiskiem --log_level=message, zamiast wpisywac make test
