@@ -32,7 +32,9 @@ http://www.boost.org/doc/libs/1_57_0/libs/test/doc/html/utf/testing-tools/refere
 
 SERIALIZATION:
 http://www.boost.org/doc/libs/1_37_0/libs/serialization/doc/archives.html#archive_models
+
 http://stackoverflow.com/questions/8370727/error-serializing-an-abstract-class-with-boost
+
 http://www.boost.org/doc/libs/1_57_0/libs/serialization/doc/special.html#export
 
 CMAKE_BOOST_TESTS:
